@@ -1,0 +1,91 @@
+<!doctype html><html lang="es-MX"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Miranda Dev Studio | Diseño web y sistemas</title>
+<meta name="description" content="Diseño web, menús digitales, sistemas de gestión y tableros de producción a medida en el Estado de México.">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px;--a:#94ffcf;--l:#27323a;--m:#a7b3bd;background:#080d12;color:#f4f8fa;font:16px Arial,sans-serif}body,h1,h2,h3,p{margin:0}main,.bar,footer{width:min(1160px,90%);margin:auto}header{position:sticky;top:0;background:#080d12ef;backdrop-filter:blur(16px);z-index:5;border-bottom:1px solid var(--l)}.bar,nav,.row,.actions,.brand{display:flex;align-items:center;gap:14px;justify-content:space-between}.bar{height:76px}.brand{font-size:19px;letter-spacing:-.7px;gap:9px}.brand svg{width:38px}nav{gap:28px}a,button{color:inherit;text-decoration:none;font:inherit;cursor:pointer}button,.btn{background:#131c24;border:1px solid #33404b;border-radius:12px;padding:14px 20px;font-weight:600;font-size:14px;display:inline-flex;align-items:center;justify-content:center;gap:12px;transition:.25s}button:hover,.btn:hover{transform:translateY(-2px);border-color:var(--a)}.green,button[aria-pressed=true]{background:var(--a);color:#061912;border-color:transparent}nav a,small,footer{color:var(--m);font-size:14px}nav a:hover,nav a.active,em,.tag,b.price,footer a{color:var(--a);font-style:normal}
+section{padding:64px 0;border-bottom:1px solid var(--l)}#inicio{position:relative;display:grid;grid-template-columns:55% 45%;align-items:center;min-height:560px;overflow:hidden}.art{position:relative;aspect-ratio:1.05;background:radial-gradient(ellipse,#14403e99,transparent 69%);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 90%,transparent)}canvas{width:100%;height:100%;position:absolute}.tag{font:12px monospace;letter-spacing:1.7px;text-transform:uppercase}h1{font-size:clamp(46px,6vw,82px);line-height:1.01;letter-spacing:-.065em;margin:24px 0}p{color:var(--m);line-height:1.6}#inicio p{max-width:490px;font-size:18px}.actions{justify-content:flex-start;flex-wrap:wrap;margin-top:28px}h2{font-size:clamp(30px,4vw,48px);letter-spacing:-.05em;margin:12px 0 30px}h3{font-size:21px;letter-spacing:-.6px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}article,.box,dialog{background:linear-gradient(135deg,#131d26,#0e151d);border:1px solid var(--l);border-radius:22px;padding:26px;box-shadow:0 14px 25px #0003;color:inherit}article{display:flex;flex-direction:column;gap:15px;transition:.3s}article:hover{translate:0 -4px;border-color:#47625f}article p{flex:1;font-size:15px}.preview{height:168px;border-radius:14px;background:radial-gradient(at top right,var(--t),transparent 90%),#090f16;display:grid;place-items:center;overflow:hidden}.mini{width:78%;padding:16px;background:#0d151df5;border:1px solid #ffffff30;border-radius:12px;transform:rotate(-5deg);box-shadow:0 12px 24px #0006;font-size:13px}.bars{height:64px;display:flex;align-items:end;gap:5px;margin-top:10px}.bars i{flex:1;background:linear-gradient(var(--c),var(--t));border-radius:4px}.mini .row{margin-top:10px;border-top:1px solid #ffffff24;padding-top:7px;color:var(--c)}.mini strong{color:var(--c);font-size:26px;display:block;margin-top:10px}details{padding:18px 0;border-bottom:1px solid var(--l)}summary{cursor:pointer}details p{margin-top:12px}.split{display:grid;grid-template-columns:1.35fr 1fr;gap:24px;align-items:start}.item{padding:18px 0;border-bottom:1px solid var(--l)}.item small{display:block;margin-top:6px}.qty{display:flex;align-items:center;gap:10px}.qty button{padding:0;width:38px;height:38px;font-size:20px}.box{position:sticky;top:100px}.box p{font-size:14px;margin:16px 0}output{display:block;font-size:38px;letter-spacing:-2px;margin:14px 0}.box .btn{width:100%}textarea{width:100%;background:#080e14;color:white;border:1px solid #34434e;border-radius:10px;padding:12px;font:inherit;margin:10px 0;resize:vertical}footer{padding:40px 0;line-height:2}dialog{width:min(520px,94%);margin:auto}dialog::backdrop{background:#02060bd9}dialog p,dialog h3{margin:18px 0}dialog .item{font-size:15px}.enter,dialog[open]{animation:rise .45s ease-out}@keyframes rise{from{opacity:0;transform:translateY(12px)}}.active{font-weight:bold}
+@media(max-width:850px){.grid,.split{grid-template-columns:1fr}.grid article{padding:20px}nav{position:fixed;top:calc(100dvh - 66px);left:0;width:100%;height:66px;background:#101820;border-top:1px solid var(--l);padding:0 5%;gap:5px}header{backdrop-filter:none}.bar{height:66px}.brand{font-size:16px}.bar .btn{padding:10px}.brand svg{width:30px}#inicio{grid-template-columns:1fr;padding:44px 0 0}.art{width:min(100%,410px);margin:auto;aspect-ratio:1.25}section{padding:40px 0}footer.row{display:block;padding-bottom:100px}.actions{gap:8px}.actions>*{padding:13px}.box{position:static}.item{gap:6px}nav a{font-size:13px}.tag{font-size:10px}.box,dialog{padding:18px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+<header><div class="bar"><a href="#inicio" class="brand"><svg viewBox="0 0 40 36" fill="none" stroke="#94ffcf" stroke-width="6"><path d="M3 32V6L20 24 37 6V32"/></svg><strong>Miranda Dev Studio</strong></a><nav><a href="#inicio">Inicio</a><a href="#proyectos">Proyectos</a><a href="#web">Diseño web</a><a href="#cotizar">Cotizar</a></nav><a class="btn green" href="https://wa.me/5217221383605?text=Hola%2C%20me%20interesa%20cotizar%20un%20proyecto." target="_blank" rel="noopener">WhatsApp ↗</a></div></header>
+<main>
+<section id="inicio"><div class="enter"><span class="tag">● &nbsp; Estudio de desarrollo · México</span><h1>Diseño web y<br><em>sistemas a<br>tu medida.</em></h1><p>Desde un menú que recibe pedidos por WhatsApp hasta un tablero que te muestra la producción de cada turno.</p><div class="actions"><a class="btn green" href="#cotizar">Cotizar mi web ↗</a><a class="btn" href="#proyectos">Ver proyectos ↓</a></div></div><div class="art"><canvas width="900" height="860" aria-hidden="true"></canvas></div></section>
+<section id="proyectos"><span class="tag">01 / Portafolio</span><h2>Proyectos en acción</h2><div class="grid" id="cards"></div></section>
+<section id="web"><span class="tag">02 / Diseño web</span><h2>Lo que incluye tu sitio</h2><div id="features"></div></section>
+<section id="cotizar"><span class="tag">03 / Cotizador · MXN</span><h2>Arma tu página</h2><div class="split"><div><p>El menú incluye una sección. Agrega un botón por cada sección adicional o cotiza integraciones para una página existente.</p><div id="items"></div></div>
+<div class="box"><div class="row"><b>Tu selección</b><button id="clear">Limpiar</button></div><p id="list"></p><small>Subtotal estimado en MXN</small><output aria-live="polite"></output><label for="notes">Cuéntame sobre tu negocio</label><textarea id="notes" maxlength="500" rows="3" placeholder="Ej. Tengo una cafetería y quiero recibir pedidos…"></textarea><a class="btn green" id="send" target="_blank" rel="noopener">Consultar por WhatsApp ↗</a><p>Revisa el mensaje antes de enviarlo. El desarrollo a medida, el QR, el dominio propio y los cambios posteriores se cotizan aparte.</p></div></div></section>
+</main>
+<footer class="row"><div><b>Miranda Dev Studio</b><br><a href="https://www.facebook.com/share/17P12g7ywE/" target="_blank" rel="noopener">Facebook ↗</a> &nbsp; · &nbsp; <a href="#inicio">Volver arriba ↑</a></div><div>Atención · Hora del centro de México<br><span id="week">Lunes a sábado · 08:00 a 20:00</span><br><span id="sun">Domingo · Cerrado</span></div><div><em id="status"></em> &nbsp; <time></time></div></footer>
+<dialog><div class="row"><span class="tag">Demo · Datos simulados</span><button onclick="this.closest('dialog').close()">Cerrar ×</button></div><div id="demo"></div><a class="btn green" id="ask" target="_blank" rel="noopener">Quiero algo similar ↗</a></dialog>
+<script>
+const $=s=>document.querySelector(s),wa=s=>'https://wa.me/5217221383605?text='+encodeURIComponent(s),money=v=>'$'+v.toLocaleString('es-MX')
+const projects=[
+['La Bonanza','Menú digital para elegir platillos y calcular el total antes de pedir.','#ffcb8a','#865031','Carta del día','Tacos dorados|$85','Agua fresca|$30'],
+['La Chona ERP','Control de inventario, ventas y pedidos de cocina por sucursal.','#c7b5ff','#523e89','Ventas de hoy','Matriz|$8,420','Producción|$5,200'],
+['Prod Monitor','Producción por turno, eficiencia de máquinas y porcentaje de scrap.','#94ffcf','#15594d','OEE · Turno 1']]
+$('#cards').innerHTML=projects.map(([name,desc,c,t,title,...rows],i)=>`<article><div class="preview" style="--t:${t};--c:${c}"><div class="mini">${title}${i===2?bars([50,75,64,90,65,72,83,76]):rows.map(r=>'<div class="row">'+r.replace('|','<b>')+'</b></div>').join('')}</div></div><h3>${name}</h3><p>${desc}</p><button onclick="showDemo(${i})">Probar demo ↗</button></article>`).join('')
+function bars(a){return '<div class="bars">'+a.map(x=>'<i style="height:'+x+'%"></i>').join('')+'</div>'}
+function showDemo(i){
+ const name=projects[i][0];$('#ask').href=wa('Hola, quiero cotizar un proyecto similar a '+name)
+ $('#demo').innerHTML='<h3>'+name+'</h3><div id="controls" class="actions"></div><div id="result"></div>'
+ if(!i){let q=[0,0];function menu(){
+ $('#result').innerHTML=['Tacos dorados','Agua fresca'].map((x,k)=>step(x+' · '+[85,30][k]+' MXN',q[k],k,99)).join('')+'<p>Total '+money(q[0]*85+q[1]*30)+'</p>'}
+ $('#result').onclick=e=>change(e,q,menu);menu()
+ }else{
+ const names=i===1?['Matriz','Producción']:['Turno 1','Turno 2','Turno 3']
+ $('#controls').innerHTML=names.map(n=>'<button>'+n+'</button>').join('')
+ function select(k){[...$('#controls').children].forEach((b,j)=>{b.setAttribute('aria-pressed',j===k);b.onclick=()=>select(j)})
+ $('#result').innerHTML=i===1?'<p>Ventas de hoy</p><output>'+money([8420,5200][k])+'</output><p>Pedidos en cocina · '+[7,4][k]+'<br>Existencias de tortilla · '+[12,35][k]+' kg</p>':'<p>OEE · '+[72,81,68][k]+'% &nbsp; / &nbsp; Scrap · '+[3.1,2.4,5][k]+'%</p><div style="--c:#94ffcf;--t:#126352">'+bars([[50,75,64,90,65,72,83,76],[80,81,74,89,93,75,85,71],[65,66,58,71,68,73,69,74]][k])+'</div><p>Eficiencia por hora · 8 horas</p>'}
+ select(0)}
+ $('dialog').showModal()
+}
+$('#features').innerHTML=[
+['Diseño adaptable','La página se ajusta a computadora, laptop, tablet y celular.'],
+['Alojamiento, HTTPS y subdominio','Incluye alojamiento en GitHub Pages, conexión cifrada y subdominio gratuito. Puedes solicitar un dominio propio con costo adicional.'],
+['Presencia en Google','Configuración SEO y solicitud de indexación para que puedan encontrar tu sitio.'],
+['Mantenimiento y capacitación','Un mes de mantenimiento gratuito, minicurso y archivos organizados. Después, los cambios de precios, fotos o diseño tienen costo según el alcance.'],
+['Ejemplo de acceso por QR · cotización aparte','Un cliente escanea el código de su mesa para abrir la carta, consultar precios y elegir sus platillos. También puedes enlazar un catálogo o tus eventos.']
+].map(([a,b])=>'<details><summary>'+a+'</summary><p>'+b+'</p></details>').join('')
+const rates=[['Menú virtual',1500,1,'Una sección'],['Botones adicionales',500,99,'Por botón'],['Redes sociales',250,99,'Por perfil'],['WhatsApp',300,1,'Mensaje para pedidos o consultas'],['Google Maps',500,1,'Ubicación y ruta'],['Horario en tiempo real',500,1,'Indicador abierto o cerrado']]
+let counts=rates.map(()=>0)
+function step(label,n,k,max){return `<div class="row item"><div>${label}</div><div class="qty"><button aria-label="Restar ${label.split('<')[0]}" data-k="${k}" data-v="-1" ${n?'':'disabled'}>−</button>${n}<button aria-label="Agregar ${label.split('<')[0]}" data-k="${k}" data-v="1" ${n>=max?'disabled':''}>+</button></div></div>`}
+function change(e,q,fn){let b=e.target;if(!b.dataset.v)return;q[b.dataset.k]+=Number(b.dataset.v);let parent=b.closest('.item').parentNode;fn();parent.querySelector('button[data-k="'+b.dataset.k+'"][data-v="'+b.dataset.v+'"]')?.focus({preventScroll:true})}
+function calc(){
+ let sum=0,lines=[]
+ rates.forEach(([a,v],k)=>{if(counts[k]){sum+=v*counts[k];lines.push(a+' × '+counts[k]+' = '+money(v*counts[k]))}})
+ $('#list').innerText=lines.join('\n')||'Selecciona servicios o describe un proyecto a medida.'
+ $('output').textContent=money(sum)
+ $('#send').href=wa(['Hola, Miranda Dev Studio. Me interesa una cotización.',...lines,sum?'Subtotal estimado: '+money(sum)+' MXN':'',$('#notes').value].filter(Boolean).join('\n'))
+}
+function draw(){ $('#items').innerHTML=rates.map(([a,v,m,d],k)=>step(a+'<small>'+money(v)+' · '+d+'</small>',counts[k],k,m)).join('');calc()}
+$('#items').onclick=e=>change(e,counts,draw);$('#notes').oninput=calc;$('#clear').onclick=()=>{counts.fill(0);$('#notes').value='';draw()};draw()
+const clock=new Intl.DateTimeFormat('en-GB',{timeZone:'America/Mexico_City',weekday:'short',hour:'2-digit',minute:'2-digit',second:'2-digit'})
+function tick(){let [day,t]=clock.format().split(/,? /),sun=day==='Sun',open=!sun&&t>='08:00'&&t<'20:00';$('time').textContent=t;$('#status').textContent=open?'● Abierto':'● Cerrado';$('#status').style.color=open?'':'#ffa892';$('#week').classList.toggle('active',!sun);$('#sun').classList.toggle('active',sun)}
+tick();setInterval(tick,1000)
+function track(){let a=[...document.querySelectorAll('nav a')],k=a.filter(l=>$(l.hash).getBoundingClientRect().top<innerHeight*.35).length-1;if(scrollY+innerHeight>=document.documentElement.scrollHeight-3)k=3;a.forEach((l,i)=>l.classList.toggle('active',i===k))}
+addEventListener('scroll',track,{passive:true});track()
+</script>
+<script>
+// Nudo tridimensional formado por anillos
+const canvas=$('canvas'),ctx=canvas.getContext('2d'),tau=Math.PI*2
+function knot(t){let r=215+85*Math.cos(3*t);return [r*Math.cos(2*t),r*Math.sin(2*t),135*Math.sin(3*t)]}
+const rings=Array.from({length:230},(_,i)=>{
+ let t=i*tau/230,p=knot(t),[x,y,z]=knot(t+.001).map((v,k)=>v-p[k]),r=Math.hypot(x,y),l=Math.hypot(x,y,z)
+ return Array.from({length:37},(_,j)=>{let a=64*Math.cos(j*tau/36),b=64*Math.sin(j*tau/36)
+ return [p[0]+(a*y+b*x*z/l)/r,p[1]+(-a*x+b*y*z/l)/r,p[2]-b*r/l]})
+})
+let last=-100,frame
+function paint(ms){
+ if(!matchMedia('(prefers-reduced-motion: reduce)').matches)frame=requestAnimationFrame(paint)
+ if(ms-last<40)return;last=ms
+ ctx.clearRect(0,0,900,860)
+ ctx.fillStyle='#87cbcb55';for(let x=0;x<900;x+=36)for(let y=0;y<860;y+=36)ctx.fillRect(x,y,2,2)
+ let a=.28+ms*.000055,c=Math.cos(a),s=Math.sin(a),b=.53+.21*Math.sin(ms*.00032),u=Math.cos(b),v=Math.sin(b)
+ let lines=rings.map(row=>row.map(([x,y,z])=>[450+x*c-y*s,430+(x*s+y*c)*u-z*v,(x*s+y*c)*v+z*u]))
+ lines.sort((a,b)=>a[0][2]-b[0][2])
+ ctx.lineWidth=2
+ for(let row of lines){let k=Math.max(0,Math.min(1,(row[0][2]+270)/540))
+ ctx.beginPath();for(let [x,y] of row)ctx.lineTo(x,y)
+ ctx.fillStyle='#0a182433';ctx.fill();ctx.strokeStyle='hsla('+(223-70*k)+',95%,'+(45+34*k)+'%,'+(.45+.54*k)+')';ctx.stroke()}
+}
+new IntersectionObserver(([e])=>{cancelAnimationFrame(frame);if(e.isIntersecting){last=-100;paint(performance.now())}}).observe(canvas)
+</script></html>
